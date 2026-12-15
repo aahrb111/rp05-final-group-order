@@ -20,4 +20,7 @@ To run the workbook tests, install pytest with `python -m pip install pytest`, t
 
 ## Team
 
-The Product Owner is [name and GitHub username]. The Software Developer is [name and GitHub username]. The QA Tester is [name and GitHub username]. The QA Engineer is [name and GitHub username].
+- Product Owner: @anmaa511-dev
+- Software Developer: @aahrb111
+- QA Tester: @mjjedd55
+- QA Engineer: @250471-hub
